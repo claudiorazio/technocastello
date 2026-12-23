@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#121212">
+  <meta name="description" content="Stiamo costruendo il technocastello, aiutaci anche tu, un mattone alla volta.">
+  <title>TECNOCASTELLO — Stiamo costruendo</title>
+  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACklEQVR4nGNgAAIAAAUAAen63NgAAAAASUVORK5CYII=">
+  <style>
+    @font-face { font-family:'TC Blackletter'; src:url('data:font/woff;base64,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') format('woff'); font-weight:400; font-style:normal; font-display:swap; }
+    :root {
+      color-scheme:dark; --bg:#121212; --ink:#fff; background:var(--bg); color:var(--ink); font-family:'Courier New',monospace;
+      --cols:30; --visible-rows:10; --flight-duration:330ms; --scroll-duration:260ms; --slope:.577350269;
+    }
+    *,*::before,*::after { box-sizing:border-box; }
+    html,body { margin:0; height:100%; width:100%; overflow:hidden; }
+    body { -webkit-tap-highlight-color:transparent; touch-action:manipulation; }
+    /* The middle grid track receives exactly the height not occupied by the title and controls. */
+    main { height:100vh; height:100dvh; width:100%; padding:clamp(7px,2.4vh,24px) 12px; display:grid; grid-template-rows:auto minmax(0,1fr) auto; gap:clamp(6px,1.8vh,18px); justify-items:center; overflow:hidden; cursor:pointer; user-select:none; -webkit-user-select:none; }
+    header { text-align:center; width:100%; min-width:0; }
+    h1 { margin:0; font-family:'TC Blackletter',Georgia,serif; font-weight:400; font-size:clamp(18px,min(9.6vw,11vh),102px); letter-spacing:-.025em; line-height:1; white-space:nowrap; }
+    .subtitle { margin:clamp(5px,1.2vh,12px) auto 0; max-width:540px; font-size:clamp(10px,min(2.7vw,2.7vh),14px); line-height:1.35; letter-spacing:.045em; }
+    .stage-fit { display:grid; place-items:center; width:100%; min-width:0; min-height:0; container-type:size; }
+    .stage {
+      /* Fallback for older engines; the container-query rule below uses the actual free space. */
+      --unit:max(.1px,min(14px,calc((100vw - 32px) / 31.4),calc((100vh - 155px) / 35.5)));
+      --row-h:calc(1.7 * var(--unit)); --gutter:min(1px,calc(.07 * var(--unit))); --stroke:clamp(.65px,calc(.1 * var(--unit)),1.4px);
+      --wall-width:calc(var(--unit) * var(--cols)); --brick-depth:calc(1.4 * var(--unit)); --depth-rise:calc(var(--brick-depth) * var(--slope));
+      --top-pad:calc(var(--depth-rise) + 2px); --wall-rise:calc(var(--wall-width) * var(--slope));
+      position:relative; isolation:isolate; width:calc(var(--wall-width) + var(--brick-depth)); height:calc(var(--row-h) * var(--visible-rows) + var(--wall-rise) + var(--top-pad));
+    }
+    @supports (width:1cqw) and (height:1cqh) {
+      /* Full projected width = 31.4 units; full projected height < 35.5 units + 2px.
+         Thus the isometric scene fits both axes of the available middle track. */
+      .stage { --unit:max(.1px,min(14px,calc((100cqw - 4px) / 31.4),calc((100cqh - 4px) / 35.5))); }
+    }
+    /* The masonry window clips old courses, but the flying brick enters across the whole screen. */
+    .window { position:absolute; inset:0; overflow:hidden; z-index:1; }
+    .masonry { position:absolute; top:var(--top-pad); left:0; width:var(--wall-width); transform:translateY(0); }
+    .masonry.offset { transform:translateY(calc(-1 * var(--row-h))); }
+    .masonry.scrolling { transition:transform var(--scroll-duration) cubic-bezier(.22,.72,.24,1); }
+    .course { position:relative; height:var(--row-h); z-index:var(--course-z); }
+    .slot,.flight {
+      position:absolute; left:calc(var(--x) * var(--unit)); top:calc(var(--x) * var(--unit) * var(--slope));
+      width:calc(var(--w) * var(--unit)); height:var(--row-h); pointer-events:none; z-index:var(--x);
+      --brick-width:calc(var(--w) * var(--unit) - 2 * var(--gutter));
+    }
+    /* Every brick is one opaque CSS cuboid: upper face, right face and front face.
+       Shared coordinates keep neighboring bricks on the same isometric plane. */
+    .cube { position:absolute; left:var(--gutter); top:calc(var(--gutter) * (1 + var(--slope))); width:var(--brick-width); height:calc(var(--row-h) - 2 * var(--gutter)); visibility:hidden; }
+    .slot.placed .cube,.flight .cube { visibility:visible; }
+    .cube::before,.cube::after,.cube .front { content:''; position:absolute; display:block; background:var(--bg); border:var(--stroke) solid var(--ink); transform-origin:0 0; }
+    /* Top: axes (1,+tan30°) and (1,−tan30°). */
+    .cube::before { left:0; top:0; width:100%; height:var(--brick-depth); transform:matrix(1,.577350269,1,-.577350269,0,0); z-index:1; }
+    /* Right face begins at the projected front-right corner. */
+    .cube::after { left:100%; top:calc(var(--brick-width) * var(--slope)); width:var(--brick-depth); height:100%; transform:skewY(-30deg); z-index:2; }
+    .cube .front { inset:0; transform:skewY(30deg); z-index:3; }
+    .flight { top:calc(var(--top-pad) + var(--x) * var(--unit) * var(--slope)); transform:translate3d(115vw,0,0); z-index:calc(10 + var(--x)); }
+    .flight.arrive { transform:translate3d(0,0,0); transition:transform var(--flight-duration) cubic-bezier(.16,.84,.25,1); }
+    .controls { display:flex; flex-direction:column; align-items:center; text-align:center; min-width:0; }
+    .build { appearance:none; padding:2px 0 3px; border:0; border-bottom:1px solid var(--ink); background:var(--bg); color:var(--ink); font:inherit; font-size:clamp(10px,2.7vh,13px); letter-spacing:.08em; cursor:pointer; }
+    .build:focus-visible { outline:1px solid var(--ink); outline-offset:4px; }
+    .pulse {
+      position:absolute; z-index:100; left:50%; top:50%; transform:translate(-50%,-50%); appearance:none;
+      width:min(64px,18%); aspect-ratio:1; max-width:100%; padding:0; border:1.5px solid var(--ink); border-radius:50%; display:grid; place-items:center;
+      background:var(--bg); color:var(--ink); cursor:pointer; font:400 clamp(18px,5vw,28px)/1 'Courier New',monospace;
+    }
+    .pulse::before { content:''; position:absolute; inset:-1px; border:1px solid var(--ink); border-radius:50%; pointer-events:none; animation:pulse 1.55s cubic-bezier(.2,.6,.35,1) infinite; }
+    @keyframes pulse { 0%{ transform:scale(1);opacity:.85; } 80%,100%{ transform:scale(1.65);opacity:0; } }
+    .pulse:focus-visible { outline:1px solid var(--ink); outline-offset:5px; }
+    .pulse[hidden] { display:none; }
+    @media(prefers-reduced-motion:reduce){ :root{--flight-duration:1ms;--scroll-duration:1ms;} .pulse::before{animation:none;} }
+  </style>
+</head>
+<body>
+<main id="page">
+  <header><h1>TECNOCASTELLO</h1><p class="subtitle">stiamo costruendo il technocastello, aiutaci anche tu</p></header>
+  <div class="stage-fit" id="stage-fit">
+    <section class="stage" id="stage" aria-label="Costruzione infinita del castello">
+      <div class="window" aria-hidden="true"><div class="masonry" id="masonry"></div></div>
+      <button class="pulse" id="start" type="button" aria-label="Aggiungi il primo mattone"><span aria-hidden="true">+</span></button>
+    </section>
+  </div>
+  <div class="controls">
+    <button class="build" id="build" type="button" aria-label="Aggiungi un mattone">clicca dove ti pare</button>
+    <noscript>Attiva JavaScript per costruire.</noscript>
+  </div>
+</main>
+<script>
+(() => {
+  'use strict';
+  const COLS=30,RETAIN_ROWS=32;
+  // Each brick is [left edge,width] on a 30-column discrete construction grid.
+  // Courses are ordered from the base upwards. Every module begins and ends with the
+  // same central shaft, so towers can be stacked indefinitely without a seam.
+  const FOUNDATION=[
+    [[3,6],[9,6],[15,6],[21,6]],
+    [[4,5],[9,4],[17,4],[21,5]],
+    [[4,6],[10,3],[17,3],[20,6]],
+    [[4,5],[9,6],[15,6],[21,5]],
+    [[3,6],[9,6],[15,6],[21,6]],
+    [[3,2],[6,2],[11,4],[15,4],[22,2],[25,2]],
+    [[11,4],[15,4]],
+    [[11,3],[16,3]],
+    [[11,4],[15,4]]
+  ];
+  const GATEHOUSE=[
+    [[11,4],[15,4]], [[10,5],[15,5]], [[8,4],[12,6],[18,4]],
+    [[6,4],[10,5],[15,5],[20,4]], [[5,3],[9,3],[12,6],[18,3],[22,3]],
+    [[5,5],[10,5],[15,5],[20,5]], [[4,6],[10,5],[15,5],[20,6]],
+    [[4,2],[8,2],[11,4],[15,4],[20,2],[24,2]], [[11,4],[15,4]],
+    [[11,3],[16,3]], [[11,3],[16,3]], [[11,4],[15,4]]
+  ];
+  const SIDE_TOWER=[
+    [[11,4],[15,4]], [[9,5],[14,5],[19,3]], [[6,5],[11,4],[15,4],[19,3]],
+    [[4,4],[8,4],[12,4],[16,4],[20,2]], [[4,2],[7,2],[10,5],[15,4],[20,2]],
+    [[3,5],[8,4],[12,5],[17,5]], [[3,2],[7,2],[11,4],[15,4],[20,2]],
+    [[11,4],[15,4]], [[11,3],[16,3]], [[11,3],[16,3]], [[11,4],[15,4]]
+  ];
+  const KEEP=[
+    [[11,4],[15,4]], [[10,5],[15,5]], [[9,6],[15,6]],
+    [[9,5],[16,5]], [[9,5],[16,5]], [[9,6],[15,6]],
+    [[8,7],[15,7]], [[8,2],[11,4],[15,4],[20,2]],
+    [[11,4],[15,4]], [[11,3],[16,3]], [[11,4],[15,4]]
+  ];
+  const mirror=module=>module.map(r=>r.map(([x,w])=>[COLS-x-w,w]).sort((a,b)=>a[0]-b[0]));
+  // A finite cycle of reusable architectural motifs. The number of cycles is unbounded.
+  const MODULES=[GATEHOUSE,SIDE_TOWER,KEEP,mirror(SIDE_TOWER)];
+  const CYCLE=MODULES.flat();
+  function coursePattern(index){return index<FOUNDATION.length?FOUNDATION[index]:CYCLE[(index-FOUNDATION.length)%CYCLE.length];}
+  const page=document.getElementById('page'),stage=document.getElementById('stage'),masonry=document.getElementById('masonry');
+  const buildControl=document.getElementById('build'),startControl=document.getElementById('start');
+  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+  const wait=ms=>new Promise(resolve=>setTimeout(resolve,reduced.matches?1:ms));
+  const nextFrame=()=>new Promise(resolve=>requestAnimationFrame(resolve));
+  let height=0,queued=0,offset=0,current=null,busy=false;
+  function position(el,p){el.style.setProperty('--x',p.x);el.style.setProperty('--w',p.w);}
+  function insertCube(el){const cube=document.createElement('span');cube.className='cube';const front=document.createElement('span');front.className='front';cube.appendChild(front);el.appendChild(cube);}
+  function makeCourse(index){
+    const el=document.createElement('div');el.className='course';el.style.setProperty('--course-z',index+1);
+    const pieces=coursePattern(index).map(([x,w])=>{
+      const slot=document.createElement('div');slot.className='slot';const p={x,w,slot};position(slot,p);insertCube(slot);el.appendChild(slot);return p;
+    });
+    return {el,pieces};
+  }
+  async function fly(p){
+    const brick=document.createElement('div');brick.className='flight';position(brick,p);insertCube(brick);p.slot.classList.add('placing');stage.appendChild(brick);
+    // Force the right-offscreen starting position, then transition to the active course.
+    brick.getBoundingClientRect();await nextFrame();brick.classList.add('arrive');await wait(340);
+    p.slot.classList.remove('placing');p.slot.classList.add('placed');brick.remove();
+  }
+  async function shiftDown(){
+    height++;offset=0;current=makeCourse(height);
+    // Prepending adds one row above the existing structure; compensate with -row-height
+    // before animating back to zero. Consequently old courses move down exactly one row.
+    masonry.classList.remove('scrolling');masonry.prepend(current.el);masonry.classList.add('offset');
+    masonry.getBoundingClientRect();await nextFrame();masonry.classList.add('scrolling');masonry.classList.remove('offset');
+    await wait(275);masonry.classList.remove('scrolling');
+    while(masonry.children.length>RETAIN_ROWS)masonry.lastElementChild.remove();
+  }
+  async function pump(){
+    if(busy)return;busy=true;
+    try{
+      while(queued>0){
+        const jobs=[];
+        while(queued>0&&offset<current.pieces.length){queued--;jobs.push(fly(current.pieces[offset++]));await wait(75);}
+        await Promise.all(jobs);
+        if(offset===current.pieces.length)await shiftDown();
+      }
+    }finally{busy=false;}
+  }
+  function build(){if(!startControl.hidden)startControl.hidden=true;queued++;pump();}
+  page.addEventListener('click',build);
+  document.addEventListener('keydown',e=>{
+    if((e.key===' '||e.key==='Enter')&&!e.repeat&&e.target!==buildControl&&e.target!==startControl){e.preventDefault();build();}
+  });
+  if(!window.CSS?.supports('width','1cqw')||!window.CSS?.supports('height','1cqh')){
+    const fit=document.getElementById('stage-fit');
+    const resize=()=>{const r=fit.getBoundingClientRect();const unit=Math.max(.1,Math.min(14,(r.width-4)/31.4,(r.height-4)/35.5));stage.style.setProperty('--unit',`${unit}px`);};
+    resize();if('ResizeObserver' in window)new ResizeObserver(resize).observe(fit);else window.addEventListener('resize',resize);
+  }
+  // The first course is only an empty guide. Not a single brick has been placed on load.
+  current=makeCourse(0);masonry.prepend(current.el);
+})();
+</script>
+<!-- Embedded font: TC Blackletter, a subset with Latin uppercase mappings derived from
+       Noto Sans Math. Copyright 2018 Google LLC. Licensed under SIL OFL 1.1.
+       Font outlines only; no external font or network request is performed.
+       SIL OPEN FONT LICENSE Version 1.1
+PREAMBLE
+.
+ The goals of the Open Font License (OFL) are to stimulate
+ worldwide development of collaborative font projects,
+ to support the font creation efforts
+ of academic and linguistic communities,
+ and to provide a free and open framework
+ in which fonts may be shared and improved
+ in partnership with others.
+ .
+ The OFL allows the licensed fonts to be used, studied,
+ modified and redistributed freely
+ as long as they are not sold by themselves.
+ The fonts, including any derivative works,
+ can be bundled, embedded,
+ redistributed and/or sold with any software
+ provided that any reserved names are not used
+ by derivative works.
+ The fonts and derivatives, however,
+ cannot be released under any other type of license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the fonts or their derivatives.
+ .
+ DEFINITIONS
+ .
+ "Font Software" refers to the set of files
+ released by the Copyright Holder(s) under this license
+ and clearly marked as such.
+ This may include source files, build scripts and documentation.
+ .
+ "Reserved Font Name" refers to any names specified as such
+ after the copyright statement(s).
+ .
+ "Original Version" refers to the collection
+ of Font Software components
+ as distributed by the Copyright Holder(s).
+ .
+ "Modified Version" refers to any derivative
+ made by adding to, deleting, or substituting --
+ in part or in whole --
+ any of the components of the Original Version,
+ by changing formats
+ or by porting the Font Software to a new environment.
+ .
+ "Author" refers to any designer, engineer, programmer,
+ technical writer or other person
+ who contributed to the Font Software.
+ .
+ PERMISSION & CONDITIONS
+ .
+ Permission is hereby granted, free of charge,
+ to any person obtaining a copy of the Font Software,
+ to use, study, copy, merge, embed, modify, redistribute,
+ and sell modified and unmodified copies of the Font Software,
+ subject to the following conditions:
+ .
+ 1) Neither the Font Software nor any of its individual components,
+ in Original or Modified Versions,
+ may be sold by itself.
+ .
+ 2) Original or Modified Versions of the Font Software
+ may be bundled, redistributed and/or sold with any software,
+ provided that each copy contains the above copyright notice
+ and this license.
+ These can be included either as stand-alone text files,
+ human-readable headers or in the appropriate
+ machine-readable metadata fields within text or binary files
+ as long as those fields can be easily viewed by the user.
+ .
+ 3) No Modified Version of the Font Software may use
+ the Reserved Font Name(s)
+ unless explicit written permission is granted
+ by the corresponding Copyright Holder.
+ This restriction only applies to the primary font name
+ as presented to the users.
+ .
+ 4) The name(s) of the Copyright Holder(s)
+ or the Author(s) of the Font Software
+ shall not be used to promote,
+ endorse or advertise any Modified Version,
+ except to acknowledge the contribution(s)
+ of the Copyright Holder(s) and the Author(s)
+ or with their explicit written permission.
+ .
+ 5) The Font Software,
+ modified or unmodified, in part or in whole,
+ must be distributed entirely under this license,
+ and must not be distributed under any other license.
+ The requirement for fonts to remain under this license
+ does not apply to any document
+ created using the Font Software.
+ .
+ TERMINATION
+ .
+ This license becomes null and void
+ if any of the above conditions are not met.
+ .
+ DISCLAIMER
+ .
+ THE FONT SOFTWARE IS PROVIDED "AS IS",
+ WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+ INCLUDING BUT NOT LIMITED TO
+ ANY WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+ OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.
+ IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+ FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+ INCLUDING ANY GENERAL, SPECIAL, INDIRECT,
+ INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ ARISING FROM, OUT OF THE USE OR INABILITY TO USE
+ THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE. -->
+</body>
+</html>
